@@ -12,8 +12,8 @@ const char SSID[] = "Wokwi-GUEST";
 const char PASS[] = "";
 
 // Configuración de conexión a Firebase Realtime Database e identificador de estación
-#define FIREBASE_URL "https://biu-estacion-meteorologica-default-rtdb.europe-west1.firebasedatabase.app"
-#define STATION_ID "estacion_01"
+#define FIREBASE_URL "YOUR_FIREBASE_URL"
+#define STATION_ID "YOUR_STATION_ID"
 
 // Configuración de conexión NTP (zona horaria en segundos, ej. 3600 para CET / UTC+1)
 const char* ntpServer = "pool.ntp.org";
